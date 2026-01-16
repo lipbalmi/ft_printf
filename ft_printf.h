@@ -6,7 +6,6 @@
 #include <unistd.h>
 #include "libft.h"
 
-char *puthex_fd(int n, int fd);
 int ft_printf(const char *format, ...);
 
 #endif
