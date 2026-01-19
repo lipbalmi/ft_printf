@@ -32,13 +32,15 @@ FILES = ft_isalpha.c \
 	ft_putchar_fd.c \
 	ft_putchar_fd_ret.c \
 	ft_putstr_fd.c \
-	ft_putchar_fd_ret.c \
+	ft_putstr_fd_ret.c \
 	ft_putendl_fd.c \
 	ft_putnbr_fd.c \
 	ft_intlen_hex.c \
 	ft_intlen_dec.c \
 	ft_puthex_upper.c \
-	ft_puthex_lower.c
+	ft_puthex_lower.c \
+	ft_putaddress.c \
+	ft_addresslen.c
 BONUS_FILES = ft_lstnew.c \
 			ft_lstadd_front.c \
 			ft_lstsize.c \

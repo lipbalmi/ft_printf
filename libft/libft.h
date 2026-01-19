@@ -688,7 +688,7 @@ int	ft_intlen_dec(int n);
 /// A function that measures the length of an integer in base-16.
 ///
 /// \param n The integer to measure the length of.
-/// \return The length of th integer.
+/// \return The length of the integer.
 /// 
 /// The function takes the given integer and counts how many times it is
 /// by 16. The count is stored in the variable *n* and returned.
@@ -724,4 +724,29 @@ int ft_puthex_lower(unsigned int n);
 /// The string is finally printed and the number of printed characters
 /// returned.
 int ft_puthex_upper(unsigned int n);
+///
+/// A function that measures the length of a memory address.
+///
+/// \param n The long unsigned int that contains teh address.
+/// \return The length of the address..
+/// 
+/// The function takes the given address and counts how many times it is
+/// by 16. The count is stored in the variable *n* and returned.
+///
+int	ft_addresslen(long unsigned int n);
+///
+/// A function to print a memory address in hexadecimal base uppercase and 
+/// return the number of characters printed.
+///
+/// \param n Address to print.
+/// \return Number of characters printed.
+///
+/// The function counts the digits of *n* by dividing it through its base.
+/// It then allocates the digit length + 1 and copies the remainders of a
+/// base division of *n* one by one into the string. If the reminder lies
+/// between 10 and 16 it gets replaced by the corresponding hex letter
+/// in uppercase.
+/// The string is finally printed and the number of printed characters
+/// returned.
+int ft_putaddress(long unsigned int n);
 #endif

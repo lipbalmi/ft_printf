@@ -19,7 +19,7 @@ int	ft_puthex_lower(unsigned int n)
 		if ((n % 16) >= 10 && (n % 16) <= 16)
 			str[buff_len--] = 'a' + (6 -(16 - (n % 16)));
 		else
-			str[buff_len--] = (n % 16) + 60;
+			str[buff_len--] = (n % 16) + 48;
 		n /= 16;
 	}
 	ft_putstr_fd(str, 1);

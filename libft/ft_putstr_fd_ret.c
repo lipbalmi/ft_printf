@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-int	ft_putstr_fd_return(char *s, int fd)
+int	ft_putstr_fd_ret(char *s, int fd)
 {
 	int	i;
 

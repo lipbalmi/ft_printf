@@ -1,6 +1,6 @@
 NAME = ft_printf.a
 FILES = ft_printf.c 
-TEST = lib_ft_test
+TEST = test
 MAIN = main.c
 HEADER = ft_printf.h
 CC = cc

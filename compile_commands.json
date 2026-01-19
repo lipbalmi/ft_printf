@@ -1,0 +1,34 @@
+[
+  {
+    "arguments": [
+      "/usr/lib64/ccache/cc",
+      "-Wall",
+      "-Werror",
+      "-Wextra",
+      "-I./libft",
+      "-c",
+      "-I.",
+      "ft_printf.c"
+    ],
+    "directory": "/home/lipbalmi/Nextcloud/1milestone/ft_printf",
+    "file": "/home/lipbalmi/Nextcloud/1milestone/ft_printf/ft_printf.c"
+  },
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I./libft",
+      "-I.",
+      "-c",
+      "-fdiagnostics-color",
+      "-o",
+      "ft_printf.o",
+      "ft_printf.c"
+    ],
+    "directory": "/home/lipbalmi/Nextcloud/1milestone/ft_printf",
+    "file": "/home/lipbalmi/Nextcloud/1milestone/ft_printf/ft_printf.c",
+    "output": "/home/lipbalmi/Nextcloud/1milestone/ft_printf/ft_printf.o"
+  }
+]
