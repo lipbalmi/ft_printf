@@ -6,7 +6,7 @@ int ft_intlen_hex(int n)
 
 	out = 0;
 	if (!n)
-		return (out);
+		return (1);
 	while (n > 0)
 	{
 		out++;

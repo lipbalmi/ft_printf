@@ -1,4 +1,4 @@
-NAME = ft_printf.a
+NAME = libftprintf.a
 FILES = ft_printf.c 
 TEST = test
 MAIN = main.c
@@ -20,8 +20,10 @@ retest: clean test
 test: $(HEADER) $(FILES) $(MAIN)
 	cc $(CFLAGS) $(FILES) $(MAIN) $(LIBFT) -o $(TEST) -I.
 
-$(NAME): $(HEADER) $(FILES) 
-	cc $(CFLAGS) $(LIBFT) -c $(FILES) -I.
+$(NAME): $(FILES)
+	make -C ./libft
+	cp libft/libft.a $(NAME)
+	cc $(CFLAGS) -c $(FILES) -I./libft
 	ar rcs $(NAME) $(O_FILES)
 
 clean:

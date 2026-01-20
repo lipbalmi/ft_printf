@@ -550,8 +550,7 @@ void	ft_putendl_fd(char *s, int fd);
 /// \param n The integer to be represented.
 /// \param fd The file descriptor to be printed to.
 ///
-/// The function calls #ft_itoa to convert the integer *n* to it's string
-/// representation and then uses #ft_putstr_fd to print it.
+/// TO BE UPDATED
 ///
 void	ft_putnbr_fd(int n, int fd);
 ///
@@ -749,4 +748,40 @@ int	ft_addresslen(long unsigned int n);
 /// The string is finally printed and the number of printed characters
 /// returned.
 int ft_putaddress(long unsigned int n);
+///
+/// A function that measures the length of an integer in the given base
+/// system.
+///
+/// \param n The integer to measure the length of.
+/// \param baselen The length of the basestring.
+/// \return The length of the integer.
+/// 
+/// The function takes the given integer and counts how many times it is
+/// divisable by *baselen*.
+/// The count is stored in the variable *n* and returned.
+///
+int	ft_intlen_base(int n, int baselen);
+int	ft_longlen_base(long n, long baselen);
+///
+/// A function to print the string representation of an integer *n* to the file
+/// descriptor *fd*, in given base *base*.
+///
+/// \param n The integer to be represented
+/// \param base The base represented in a string.
+/// \param fd The file descriptor to be printed to.
+///
+/// TO BE UPDATED
+int	ft_putnbr_fd_base_ret(long n, char* base, int fd);
+///
+/// A function to print the string representation of an integer *n* to the file
+/// descriptor *fd*, in given base *base*.
+///
+/// \param n The integer to be represented
+/// \param base The base represented in a string.
+/// \param fd The file descriptor to be printed to.
+///
+/// TO BE UPDATED
+int	ft_uputnbr_fd_base_ret(unsigned long n, char* base, int fd);
+int ft_putaddress_fd_base_ret(unsigned long n, char *base, int fd);
+int ft_addresslen_base(unsigned long n, unsigned long baselen);
 #endif

@@ -40,7 +40,13 @@ FILES = ft_isalpha.c \
 	ft_puthex_upper.c \
 	ft_puthex_lower.c \
 	ft_putaddress.c \
-	ft_addresslen.c
+	ft_addresslen.c \
+	ft_putnbr_base_fd_ret.c \
+	ft_uputnbr_base_fd_ret.c \
+	ft_intlen_base.c \
+	ft_longlen_base.c \
+	ft_putaddress_base_fd_ret.c \
+	ft_addresslen_base.c
 BONUS_FILES = ft_lstnew.c \
 			ft_lstadd_front.c \
 			ft_lstsize.c \
