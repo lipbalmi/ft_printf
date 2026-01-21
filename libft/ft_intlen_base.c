@@ -1,8 +1,8 @@
 #include "libft.h"
 
-int ft_intlen_base(int n, int baselen)
+int	ft_intlen_base(int n, int baselen)
 {
-	int out;
+	int	out;
 
 	out = 0;
 	if (!n)

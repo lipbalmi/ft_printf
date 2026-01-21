@@ -1,8 +1,8 @@
 #include "libft.h"
 
-int ft_longlen_base(long n, long baselen)
+int	ft_longlen_base(long n, long baselen)
 {
-	int out;
+	int	out;
 
 	out = 0;
 	if (!n)

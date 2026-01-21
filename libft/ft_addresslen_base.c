@@ -1,8 +1,8 @@
 #include "libft.h"
 
-int ft_addresslen_base(unsigned long n, unsigned long baselen)
+int	ft_addresslen_base(unsigned long n, unsigned long baselen)
 {
-	int out;
+	int	out;
 
 	out = 0;
 	if (!n)

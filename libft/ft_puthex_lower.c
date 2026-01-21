@@ -2,10 +2,10 @@
 
 int	ft_puthex_lower(unsigned int n)
 {
-	int buff_len;
-	char *str;
-	int out;
-	
+	int		buff_len;
+	char	*str;
+	int		out;
+
 	if (!n)
 		return (0);
 	buff_len = ft_intlen_hex((int) n);
@@ -24,7 +24,7 @@ int	ft_puthex_lower(unsigned int n)
 	}
 	ft_putstr_fd(str, 1);
 	free(str);
-	return(out);
+	return (out);
 }
 
 /*

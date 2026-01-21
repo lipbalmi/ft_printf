@@ -15,7 +15,7 @@
 int	ft_putnbr_fd_base_ret(long n, char *base, int fd)
 {
 	long	baselen;
-	int	out;
+	int		out;
 
 	baselen = ft_strlen(base);
 	out = ft_longlen_base(n, baselen);
@@ -25,7 +25,6 @@ int	ft_putnbr_fd_base_ret(long n, char *base, int fd)
 		n *= -1;
 		out++;
 	}
-
 	if (n >= baselen)
 	{
 		ft_putnbr_fd_base_ret(n / baselen, base, fd);

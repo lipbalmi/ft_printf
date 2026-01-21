@@ -509,7 +509,7 @@ void	ft_putchar_fd(char c, int fd);
 /// \param fd The file descriptor to be printed to.
 /// \return 1
 ///
-int	ft_putchar_fd_ret(char c, int fd);
+int		ft_putchar_fd_ret(char c, int fd);
 ///
 /// A function to print a string pointed to by *s* to file descriptor *fd*.
 ///
@@ -531,7 +531,7 @@ void	ft_putstr_fd(char *s, int fd);
 /// The function iterates through the string and uses #ft_putchar_fd to print
 /// the individual characters.
 ///
-int	ft_putstr_fd_ret(char *s, int fd);
+int		ft_putstr_fd_ret(char *s, int fd);
 ///
 /// A function to print a string pointed to by *s* followed by a newline
 /// to file descriptor *fd*.
@@ -682,7 +682,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void*));
 /// The function takes the given integer and counts how many times it is
 /// by 10. The count is stored in the variable *n* and returned.
 ///
-int	ft_intlen_dec(int n);
+int		ft_intlen_dec(int n);
 ///
 /// A function that measures the length of an integer in base-16.
 ///
@@ -692,7 +692,7 @@ int	ft_intlen_dec(int n);
 /// The function takes the given integer and counts how many times it is
 /// by 16. The count is stored in the variable *n* and returned.
 ///
-int	ft_intlen_hex(int n);
+int		ft_intlen_hex(int n);
 ///
 /// A function to print a number in hexadecimal base lowercase and return
 /// the number of characters printed.
@@ -707,7 +707,7 @@ int	ft_intlen_hex(int n);
 /// in lowercase.
 /// The string is finally printed and the number of printed characters
 /// returned.
-int ft_puthex_lower(unsigned int n);
+int		ft_puthex_lower(unsigned int n);
 ///
 /// A function to print a number in hexadecimal base uppercase and return
 /// the number of characters printed.
@@ -722,7 +722,7 @@ int ft_puthex_lower(unsigned int n);
 /// in uppercase.
 /// The string is finally printed and the number of printed characters
 /// returned.
-int ft_puthex_upper(unsigned int n);
+int		ft_puthex_upper(unsigned int n);
 ///
 /// A function that measures the length of a memory address.
 ///
@@ -732,7 +732,7 @@ int ft_puthex_upper(unsigned int n);
 /// The function takes the given address and counts how many times it is
 /// by 16. The count is stored in the variable *n* and returned.
 ///
-int	ft_addresslen(long unsigned int n);
+int		ft_addresslen(long unsigned int n);
 ///
 /// A function to print a memory address in hexadecimal base uppercase and 
 /// return the number of characters printed.
@@ -747,7 +747,7 @@ int	ft_addresslen(long unsigned int n);
 /// in uppercase.
 /// The string is finally printed and the number of printed characters
 /// returned.
-int ft_putaddress(long unsigned int n);
+int		ft_putaddress(long unsigned int n);
 ///
 /// A function that measures the length of an integer in the given base
 /// system.
@@ -760,8 +760,8 @@ int ft_putaddress(long unsigned int n);
 /// divisable by *baselen*.
 /// The count is stored in the variable *n* and returned.
 ///
-int	ft_intlen_base(int n, int baselen);
-int	ft_longlen_base(long n, long baselen);
+int		ft_intlen_base(int n, int baselen);
+int		ft_longlen_base(long n, long baselen);
 ///
 /// A function to print the string representation of an integer *n* to the file
 /// descriptor *fd*, in given base *base*.
@@ -771,7 +771,7 @@ int	ft_longlen_base(long n, long baselen);
 /// \param fd The file descriptor to be printed to.
 ///
 /// TO BE UPDATED
-int	ft_putnbr_fd_base_ret(long n, char* base, int fd);
+int		ft_putnbr_fd_base_ret(long n, char *base, int fd);
 ///
 /// A function to print the string representation of an integer *n* to the file
 /// descriptor *fd*, in given base *base*.
@@ -781,7 +781,7 @@ int	ft_putnbr_fd_base_ret(long n, char* base, int fd);
 /// \param fd The file descriptor to be printed to.
 ///
 /// TO BE UPDATED
-int	ft_uputnbr_fd_base_ret(unsigned long n, char* base, int fd);
-int ft_putaddress_fd_base_ret(unsigned long n, char *base, int fd);
-int ft_addresslen_base(unsigned long n, unsigned long baselen);
+int		ft_uputnbr_fd_base_ret(unsigned long n, char *base, int fd);
+int		ft_putaddress_fd_base_ret(unsigned long n, char *base, int fd);
+int		ft_addresslen_base(unsigned long n, unsigned long baselen);
 #endif

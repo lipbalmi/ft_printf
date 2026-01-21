@@ -1,5 +1,6 @@
 #include "ft_printf.h"
 #include <stdio.h>
+#include <stddef.h>
 
 int     main(void)
 {
@@ -13,8 +14,6 @@ int     main(void)
         printf("orig Character %c\n", ' ');
         ft_printf("String %s\n", "hello");
         printf("String %s\n", "hello");
-        printf("OUTPUT: %d\n", (ft_printf("String %s\n", "")));
-        printf("OUTPUT: %d\n", (printf("String %s\n", "")));
         ft_printf("Pointer %p\n", ptr);
         printf("Pointer %p\n", ptr);
         ft_printf("Pointer %p\n", ptr2);

@@ -15,11 +15,10 @@
 int	ft_uputnbr_fd_base_ret(unsigned long n, char *base, int fd)
 {
 	unsigned long	baselen;
-	int	out;
+	int				out;
 
 	baselen = ft_strlen(base);
 	out = ft_addresslen_base(n, baselen);
-
 	if (n >= baselen)
 	{
 		ft_uputnbr_fd_base_ret(n / baselen, base, fd);

@@ -1,8 +1,8 @@
 #include "libft.h"
 
-int ft_addresslen(long unsigned int n)
+int	ft_addresslen(long unsigned int n)
 {
-	long unsigned int out;
+	long unsigned int	out;
 
 	out = 0;
 	if (!n)

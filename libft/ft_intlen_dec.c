@@ -1,8 +1,8 @@
 #include "libft.h"
 
-int ft_intlen_dec(int n)
+int	ft_intlen_dec(int n)
 {
-	int out;
+	int	out;
 
 	out = 0;
 	if (!n)

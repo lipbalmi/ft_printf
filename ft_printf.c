@@ -1,6 +1,5 @@
 #include "libft.h"
 #include "printf.h"
-#include <stdio.h>
 
 static int	put_address(va_list args)
 {
@@ -19,6 +18,24 @@ static int	put_address(va_list args)
 	return (out);
 }
 
+static int	put_string(va_list args)
+{
+	int		out;
+	char	*str_ptr;
+
+	str_ptr = va_arg(args, char*);
+	if (!str_ptr)
+	{
+		out = ft_putstr_fd_ret("(null)", 1);
+		return (out);
+	}
+	else
+	{
+		out = ft_putstr_fd_ret(str_ptr, 1);
+		return (out);
+	}
+}
+
 static int	put_spec(va_list args, char *spec)
 {
 	int		out;
@@ -29,7 +46,7 @@ static int	put_spec(va_list args, char *spec)
 	else if (*spec == 'c')
 		out = ft_putchar_fd_ret(va_arg(args, int), 1);
 	else if (*spec == 's')
-		out = ft_putstr_fd_ret(va_arg(args, char *), 1);
+		out = put_string(args);
 	else if (*spec == 'd' || *spec == 'i')
 		out = ft_putnbr_fd_base_ret((va_arg(args, int)), "0123456789", 1);
 	else if (*spec == 'u')
@@ -59,16 +76,16 @@ int	ft_printf(const char *format, ...)
 	out = 0;
 	while (format[i] != '\0')
 	{
-		if (format[i] != '%')
-		{
-			write(1, (&format[i]), 1);
-			out++;
-			i++;
-		}
 		if (format[i] == '%' && ft_strchr("cspdiuxX%", format[i + 1]))
 		{
 			out = out + put_spec(args, (char *)&format[i + 1]);
 			i += 2;
+		}
+		else
+		{
+			write(1, (&format[i]), 1);
+			out++;
+			i++;
 		}
 	}
 	va_end(args);

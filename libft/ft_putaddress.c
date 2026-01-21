@@ -2,10 +2,10 @@
 
 int	ft_putaddress(long unsigned int n)
 {
-	long unsigned int buff_len;
-	char *str;
-	long unsigned int out;
-	
+	long unsigned int	buff_len;
+	char				*str;
+	long unsigned int	out;
+
 	if (!n)
 		return (0);
 	buff_len = ft_addresslen(n);
@@ -25,7 +25,7 @@ int	ft_putaddress(long unsigned int n)
 	ft_putstr_fd("0x", 1);
 	ft_putstr_fd(str, 1);
 	free(str);
-	return(out);
+	return (out);
 }
 
 /*

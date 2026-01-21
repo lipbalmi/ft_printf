@@ -5,7 +5,7 @@ int	ft_puthex_upper(unsigned int n)
 	int		buff_len;
 	char	*str;
 	int		out;
-	
+
 	if (!n)
 		return (0);
 	buff_len = ft_intlen_hex((int) n);
