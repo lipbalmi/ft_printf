@@ -761,6 +761,18 @@ int		ft_putaddress(long unsigned int n);
 /// The count is stored in the variable *n* and returned.
 ///
 int		ft_intlen_base(int n, int baselen);
+///
+/// A function that measures the length of a long in the given base
+/// system.
+///
+/// \param n The long to measure the length of.
+/// \param baselen The length of the basestring.
+/// \return The length of the long.
+/// 
+/// The function takes the given long and counts how many times it is
+/// divisable by *baselen*.
+/// The count is stored in the variable *n* and returned.
+///
 int		ft_longlen_base(long n, long baselen);
 ///
 /// A function to print the string representation of an integer *n* to the file
@@ -770,18 +782,50 @@ int		ft_longlen_base(long n, long baselen);
 /// \param base The base represented in a string.
 /// \param fd The file descriptor to be printed to.
 ///
-/// TO BE UPDATED
+/// The function first measures the len of the base via #ft_strlen to then store
+/// the len of the long via #ft_longlen_base. Polarity is handled in the same way,
+/// as in #ft_putnbr_fd. Afterwards the *n* is recursively divided and modulo'd by
+/// the base, outputs that are an index of the base are printed.
+///
 int		ft_putnbr_fd_base_ret(long n, char *base, int fd);
 ///
-/// A function to print the string representation of an integer *n* to the file
-/// descriptor *fd*, in given base *base*.
+/// A function to print the string representation of an unsigned integer *n* to 
+/// the file descriptor *fd*, in given base *base*.
 ///
-/// \param n The integer to be represented
+/// \param n The unsigned integer to be represented
 /// \param base The base represented in a string.
 /// \param fd The file descriptor to be printed to.
 ///
-/// TO BE UPDATED
+/// The function first measures the len of the base via #ft_strlen to then store
+/// the len of the long via #ft_longlen_base. Afterwards the *n* is recursively 
+/// divided and modulo'd by the baselen, outputs that are an index of the base are printed.
+///
 int		ft_uputnbr_fd_base_ret(unsigned long n, char *base, int fd);
+///
+/// A function to print the string representation of a memory address *n* to the file
+/// descriptor *fd*, in given base *base*.
+///
+/// \param n The address to be represented
+/// \param base The base represented in a string.
+/// \param fd The file descriptor to be printed to.
+///
+/// The function first measures the len of the base via #ft_strlen to then store
+/// the len of the long via #ft_longlen_base. Polarity is handled in the same way,
+/// as in #ft_putnbr_fd. Afterwards the *n* is recursively divided and modulo'd by
+/// the baselen, outputs that are an index of the base are printed.
+///
 int		ft_putaddress_fd_base_ret(unsigned long n, char *base, int fd);
+///
+/// A function that measures the length of an address in the given base
+/// system.
+///
+/// \param n The address to measure the length of.
+/// \param baselen The length of the basestring.
+/// \return The length of the long.
+/// 
+/// The function takes the given long and counts how many times it is
+/// divisable by *baselen*.
+/// The count is stored in the variable *n* and returned.
+///
 int		ft_addresslen_base(unsigned long n, unsigned long baselen);
 #endif

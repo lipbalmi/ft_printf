@@ -34,6 +34,8 @@ Kernighan & Ritchie, The C Programming Language, Second Edition (1988)
 Gustedt, Modern C, Third Edition (2025)
 Seacord, Effective C, Second Edition (2024)
 
+AI, specifically Google Gemini was utilized in this project as a last resort resource if peer-to-peer contact or Googling didn't lead me to closer to a solution. It was never used to write code.
+
 **Algorithm & Data structure**
 
 As for algorithm I chose a simple string iteration, during which the program discerned between valid conversion specifiers and normal characters. The arguments for the conversion specifiers are stored in a *va_list* and the return value in an out variable. For convenience reasons I decided to only write helper functions for those specifier cases in which additional input validation was needed (pointer retrieval with %s and %p). For all other specifiers I rewrote common libft put and print functions to return an integer with the characters printed and added it to my out.
